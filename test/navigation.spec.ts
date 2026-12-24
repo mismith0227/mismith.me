@@ -25,7 +25,6 @@ test.describe('モバイルナビゲーション', () => {
 
     // ナビリンクが表示される
     await expect(page.getByRole('link', { name: 'Home' })).toBeVisible()
-    await expect(page.getByRole('link', { name: 'Series' })).toBeVisible()
     await expect(page.getByRole('link', { name: 'Photos' })).toBeVisible()
     await expect(page.getByRole('link', { name: 'About' })).toBeVisible()
     await expect(page.getByRole('link', { name: 'Blog' })).toBeVisible()

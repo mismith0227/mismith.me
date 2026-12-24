@@ -31,8 +31,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 │   │   ├── page.tsx           # トップページ（写真スライダー）
 │   │   ├── blog/              # ブログ（カテゴリ・ページネーション付き）
 │   │   ├── note/              # ノート
-│   │   ├── series/            # シリーズ（ポートフォリオ）
-│   │   ├── photos/            # フォトギャラリー（カテゴリ別）
+│   │   ├── photos/            # フォトギャラリー（旧seriesを統合）
 │   │   ├── about/             # About
 │   │   └── request/           # リクエスト
 │   ├── components/            # 共有UIコンポーネント
@@ -83,7 +82,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 microCMS → src/libs/client.ts → src/app/*/api/ → Page Component
 ```
 
-各セクション（blog, note, photos, series）は `src/app/[section]/api/` 配下に専用の fetch 関数を持つ。
+各セクション（blog, note, photos）は `src/app/[section]/api/` 配下に専用の fetch 関数を持つ。
 
 ### 動的ルートのパターン
 

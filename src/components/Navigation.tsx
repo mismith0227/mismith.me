@@ -14,12 +14,6 @@ const navigations = [
     isExternal: false,
   },
   {
-    id: 'series',
-    label: 'Series',
-    href: '/series',
-    isExternal: false,
-  },
-  {
     id: 'photos',
     label: 'Photos',
     href: '/photos',

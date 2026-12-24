@@ -17,8 +17,8 @@ export async function generateMetadata({
   const currentCategory = contents.find((c) => c.id === category)
 
   return {
-    title: `${currentCategory?.title} | Photo`,
-    description: `${currentCategory?.title}の写真`,
+    title: `${currentCategory?.title} | Photos`,
+    description: currentCategory?.description || `${currentCategory?.title}の写真`,
     openGraph: {
       images: currentCategory
         ? `${currentCategory.feature_image.url}`
@@ -44,10 +44,13 @@ export default async function PhotoDetail({
   return (
     <Container size="lg">
       <PhotoGallery
+        pickUpPhoto={currentCategory.feature_image}
         currentCategoryName={currentCategory.title}
+        currentCategoryBody={currentCategory.body}
         data={currentCategory.photos || []}
         backText="View all Photos"
         backLink="/photos"
+        sinceAt={currentCategory.sinceAt}
         updatedAt={currentCategory.updatedAt}
       />
     </Container>

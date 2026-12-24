@@ -4,18 +4,18 @@ import Link from 'next/link'
 type Props = {
   featureImage?: { url: string; width: number; height: number }
   images?: { url: string; width: number; height: number }[]
-  categoryId?: string
+  href: string
   isPriority?: boolean
 }
 
 export const PhotoOverview = (props: Props) => {
-  const { featureImage, images, isPriority, categoryId } = props
+  const { featureImage, images, isPriority, href } = props
 
   const filteredImages = images?.slice(0, 2)
 
   return (
     <Link
-      href={`/series/${categoryId}`}
+      href={href}
       className="w-full md:hover:opacity-80 transition"
     >
       <div className="w-full md:flex md:flex-row gap-4 items-start">
